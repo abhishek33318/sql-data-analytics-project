@@ -2,6 +2,7 @@
 -- STEP 7. Change Over Time 
 
 -- Analyze sales perforomance over time 
+GO
 SELECT DATETRUNC(MONTH,order_date) AS years,
        SUM(sales_amount) AS total_sales,
        COUNT(DISTINCT customer_key) AS total_customer,
@@ -18,7 +19,8 @@ ORDER BY DATETRUNC(MONTH,order_date)
 
 
 -- Calculate the total sales per month 
--- and the running total of the sales and average price over time. 
+-- and the running total of the sales and average price over time.
+GO
 SELECT order_date,
        total_sales,
        SUM(total_sales) OVER(ORDER BY order_date) AS running_total, 
@@ -43,7 +45,7 @@ GROUP BY DATETRUNC(MONTH,order_date)
 
 -- Analyze the yearly performance of products by comparing their sales to both 
 -- the average sales performance of the product and the previous year sales ? 
-
+GO
  WITH yearly_sales_product AS (
  SELECT YEAR(order_date) AS order_year,
         p.product_name,
@@ -88,6 +90,7 @@ ORDER BY product_name, order_year
 
 
 -- Which categories contribute the most to overall sales ? 
+GO
 WITH category_sales AS(
 SELECT p.category,  
        SUM(sales_amount) AS total_sales
@@ -116,6 +119,7 @@ ORDER BY total_sales DESC;
 
 -- Segment products into cost ranges and count how many products fall into each segment 
 --  need of 1. make segment of cost 2. then count product which fall into each segment 
+GO
 WITH product_segment AS(
 SELECT product_key,
        product_name, 
@@ -141,6 +145,7 @@ ORDER BY total_product DESC;
 -- 2. Regular :- at least 12 month of history but spending 5000 euro or less.
 -- 3. New: - lifespan less than 12 months. 
 -- AND FIND THE TOTAL NUMBER OF CUSTOEMRS BY EACH GROUP .
+GO
 WITH customer_spending AS(
 SELECT c.customer_key,
        SUM(sales_amount) AS total_spending,
@@ -163,6 +168,8 @@ FROM customer_spending
 )t
 GROUP BY customer_segment
 ORDER BY total_customer DESC;
+
+GO
 
 
 
