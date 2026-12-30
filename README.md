@@ -222,4 +222,4 @@ This project follows the SQL data analytics course by **Data With Baraa**. The d
 
 **Abhishek Bhadu**
 GitHub: [abhishek33318](https://github.com/abhishek33318)
-LinkedIn: add your profile link here
+LinkedIn: (https://www.linkedin.com/in/abhishek-choudhary-b11b69229/)
