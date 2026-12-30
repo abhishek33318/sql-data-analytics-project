@@ -21,6 +21,7 @@ Highlights:
 ===============================================================================
 */
 CREATE VIEW product_report AS
+GO
 -- 1. Base Query :- retrive core columns from table 
 WITH base_query AS(
 SELECT p.product_name,
@@ -102,7 +103,7 @@ GROUP BY product_name,
         total_sales,
         last_order_date,
         avg_selling_price
-
+GO
 SELECT *
 FROM product_report
 
