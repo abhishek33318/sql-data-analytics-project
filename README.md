@@ -17,7 +17,7 @@ The project takes a "gold layer" star schema (customers, products, sales) and an
 7. [Key Findings](#key-findings)
 8. [Report Views](#report-views)
 9. [Assumptions and Notes](#assumptions-and-notes)
-10. [Credits and License](#credits-and-license)
+10. [License](#license)
 11. [Author](#author)
 
 ---
@@ -212,9 +212,9 @@ Both views return **one row per customer or product**. This is checked by compar
 
 ---
 
-## Credits and License
+## License
 
-This project follows the SQL data analytics course by **Data With Baraa**. The dataset and project roadmap come from his open-source repository, and my analysis, queries and reports were written while working through it. Released under the **MIT License**.
+The dataset and project roadmap come from the open-sourced data and with the help of claude, and my analysis, queries and reports were written while working through it. Released under the **MIT License**.
 
 ---
 
