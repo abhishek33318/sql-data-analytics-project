@@ -25,6 +25,7 @@ Highlights:-
 */
 CREATE VIEW gold.report_customer AS 
 -- 1. Base Query :- Retrieve core columns from tables 
+GO
 WITH base_query AS(
 SELECT f.order_number,
        f.product_key,
@@ -88,6 +89,8 @@ SELECT customer_key,
        total_quantity,
        total_product
 FROM customer_aggregation
+
+GO
 
 SELECT * 
 FROM gold.report_customer
